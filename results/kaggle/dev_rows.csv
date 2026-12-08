@@ -1,0 +1,67 @@
+file,digit,theme,type,pred,ok,score,ocr_conf,source,base_pred,base_ok,runtime_s
+2_CormorantGaramond-Lighttheme_3 type_3.png,2,3,3,2,1,0.655,92.0,otsu axis 0deg (a*) > | closing x1.3,"1
+3
+4",0,3.06
+1_PortLligatSlab-Regulartheme_3 type_3.png,1,3,3,1,1,0.758,95.0,kmeans k=2 cluster {1} | closing x1.3,"5
+0
+8 4 8",0,3.84
+2_EncodeSans-Lighttheme_2 type_2.png,2,2,2,2,1,0.701,93.0,kmeans k=3 cluster {2} | closing x1.8,"80
+3
+3 8",0,3.63
+6_TlwgTypisttheme_3 type_3.png,6,3,3,6,1,0.714,96.0,kmeans k=2 cluster {1} | closing x0.9,NULL,0,3.34
+9_PortLligatSlab-Regulartheme_3 type_3.png,9,3,3,5,0,0.534,68.0,kmeans k=2 cluster {1} | closing x1.8,NULL,0,3.48
+4_DejaVuSansCondensed-Obliquetheme_4 type_3.png,4,4,3,4,1,0.357,96.0,otsu axis 0deg (a*) <= | closing x1.3,NULL,0,3.71
+7_AveriaLibre-LightItalictheme_3 type_3.png,7,3,3,7,1,0.269,34.0,kmeans k=2 cluster {1} | closing x1.3,NULL,0,3.75
+3_K2D-Lighttheme_4 type_3.png,3,4,3,3,1,0.344,96.0,otsu axis 0deg (a*) <= | closing x0.9,"5
+3",0,3.77
+9_CormorantGaramond-Lighttheme_1 type_1.png,9,1,1,9,1,0.131,94.0,"kmeans k=4 clusters {0,2} | closing x1.8",NULL,0,3.59
+0_ExpletusSans-Italictheme_4 type_3.png,0,4,3,0,1,0.314,85.0,otsu axis 0deg (a*) <= | closing x0.9,"2
+2",0,3.76
+0_DejaVuSanstheme_3 type_3.png,0,3,3,0,1,0.542,68.0,kmeans k=2 cluster {1} | closing x0.9,3,0,3.42
+2_Umpush-LightObliquetheme_1 type_1.png,2,1,1,2,1,0.733,95.0,kmeans k=3 cluster {0} | closing x1.3,"5889
+3 4 4
+4 4",0,3.46
+1_DejaVuSerifCondensed-Italictheme_2 type_2.png,1,2,2,1,1,0.551,69.0,kmeans k=3 cluster {2} | closing x1.3,NULL,0,3.21
+7_DejaVuSerifCondensed-Italictheme_1 type_1.png,7,1,1,7,1,0.756,96.0,kmeans k=3 cluster {2} | closing x1.3,3,0,3.6
+5_Tillana-Boldtheme_4 type_3.png,5,4,3,5,1,0.436,95.0,otsu axis 0deg (a*) <= | closing x1.8,2,0,3.72
+1_AveriaLibre-LightItalictheme_4 type_3.png,1,4,3,1,1,0.193,65.0,otsu axis 0deg (a*) <= | closing x1.3,07,0,3.54
+3_AveriaLibre-LightItalictheme_2 type_2.png,3,2,2,3,1,0.75,96.0,kmeans k=3 cluster {2} | closing x0.9,3 8,0,3.76
+0_TlwgTypisttheme_2 type_2.png,0,2,2,0,1,0.126,85.0,kmeans k=2 cluster {0} | closing x1.3,4,0,3.49
+3_TlwgTypewriter-Obliquetheme_3 type_3.png,3,3,3,3,1,0.682,96.0,kmeans k=2 cluster {1} | closing x0.9,"2
+3
+4",0,3.34
+2_VeraMoBItheme_4 type_3.png,2,4,3,2,1,0.421,95.0,otsu axis 45deg <= | closing x1.8,2,1,3.46
+8_TitilliumWeb-SemiBoldItalictheme_1 type_1.png,8,1,1,8,1,0.523,95.0,otsu axis 0deg (a*) > | closing x1.3,7,0,3.54
+4_PlayfairDisplaySC-Italictheme_3 type_3.png,4,3,3,4,1,0.728,95.0,kmeans k=2 cluster {1} | closing x1.8,"7
+4 7",0,3.12
+5_Fahkwang-SemiBoldItalictheme_3 type_3.png,5,3,3,5,1,0.588,76.0,kmeans k=2 cluster {1} | closing x0.9,NULL,0,3.45
+8_Fahkwang-Regulartheme_4 type_3.png,8,4,3,8,1,0.367,93.0,kmeans k=3 cluster {0} | closing x1.8,2,0,4.02
+7_BalooThambi-Regulartheme_2 type_2.png,7,2,2,7,1,0.818,94.0,kmeans k=3 cluster {1} | closing x1.3,NULL,0,3.6
+9_ChangaOne-Regulartheme_2 type_2.png,9,2,2,9,1,0.768,88.0,kmeans k=3 cluster {1} | closing x1.3,"8
+4",0,4.26
+6_AveriaSerifLibre-Regulartheme_1 type_1.png,6,1,1,6,1,0.784,97.0,kmeans k=3 cluster {1} | closing x1.3,"1 33
+5 7",0,3.45
+0_Changa-Boldtheme_1 type_1.png,0,1,1,0,1,0.626,73.0,kmeans k=3 cluster {1} | closing x0.9,"4
+7
+2 7 4",0,3.07
+7_EncodeSans-Lighttheme_4 type_3.png,7,4,3,7,1,0.228,96.0,otsu axis 45deg <= | closing x0.9,"20
+3",0,3.43
+1_SpectralSC-ExtraBoldItalictheme_1 type_1.png,1,1,1,1,1,0.22,73.0,"kmeans k=4 clusters {1,2} | closing x1.3",2,0,3.32
+6_ChangaOne-Regulartheme_2 type_2.png,6,2,2,6,1,0.845,96.0,"otsu PC1(a*,b*) <= | closing x0.9","4
+2",0,2.98
+9_VeraMoBItheme_4 type_3.png,9,4,3,9,1,0.119,90.0,"otsu PC1(a*,b*) <= | closing x1.3","33 2
+0",0,2.85
+3_Ramaraja-Regulartheme_1 type_1.png,3,1,1,3,1,0.775,96.0,kmeans k=3 cluster {2} | closing x0.9,NULL,0,2.42
+5_Fahkwang-SemiBoldItalictheme_2 type_2.png,5,2,2,5,1,0.63,80.0,kmeans k=3 cluster {0} | closing x1.3,3,0,2.65
+5_DejaVuSansCondensed-Obliquetheme_1 type_1.png,5,1,1,5,1,0.761,96.0,kmeans k=3 cluster {2} | closing x0.9,"3
+0
+4",0,2.57
+8_PortLligatSlab-Regulartheme_2 type_2.png,8,2,2,8,1,0.771,95.0,"otsu PC1(a*,b*) <= | closing x0.9",35,0,2.48
+8_ExpletusSans-Italictheme_3 type_3.png,8,3,3,8,1,0.764,96.0,kmeans k=2 cluster {1} | closing x0.9,"3
+0",0,2.58
+4_HindGuntur-Boldtheme_1 type_1.png,4,1,1,0,0,0.287,84.0,kmeans k=2 cluster {0} | closing x1.8,"5
+08",0,2.52
+4_Phetsarath_OTtheme_2 type_2.png,4,2,2,4,1,0.773,96.0,kmeans k=3 cluster {0} | closing x1.3,2,0,2.42
+6_Fahkwang-SemiBoldItalictheme_4 type_3.png,6,4,3,6,1,0.425,96.0,kmeans k=2 cluster {1} | closing x1.3,"5
+4
+2",0,2.89

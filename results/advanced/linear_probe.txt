@@ -1,0 +1,7 @@
+1700 samples (150 Null), 40 fonts, 5-fold grouped CV; chance = 1/11 = 9.1%
+
+input                      accuracy   macro-F1   Null FA  redrawn->NULL   (mean over folds)
+raw RGB                       39.0%      0.389     51.9%          26.3%
+Stream A (chromatic)          67.4%      0.675     29.0%           4.8%
+Stream B (spatial)            20.7%      0.205     37.9%          36.5%
+Stream A + B                  45.4%      0.458     19.2%          26.5%
